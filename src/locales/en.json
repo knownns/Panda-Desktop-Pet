@@ -1,0 +1,986 @@
+{
+  "app": {
+    "name": "PANDA DESKTOP PET",
+    "tagline": "Your little panda, living on the desktop",
+    "controlCenter": "Panda Control Center"
+  },
+  "nav": {
+    "home": "Home",
+    "customize": "Customize Panda",
+    "animations": "Animations",
+    "behaviour": "Behaviour",
+    "settings": "Settings",
+    "about": "About",
+    "chat": "Chat",
+    "journal": "Journal",
+    "focus": "Focus",
+    "games": "Games"
+  },
+  "window": {
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "close": "Close to tray"
+  },
+  "common": {
+    "apply": "Apply Changes",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "preview": "Preview",
+    "playOnDesktop": "Play on desktop",
+    "enabled": "Enabled",
+    "on": "On",
+    "off": "Off",
+    "search": "Search",
+    "selectAll": "Select All",
+    "deselectAll": "Deselect All",
+    "seconds": "s",
+    "saved": "Saved",
+    "applied": "Changes applied to your panda",
+    "unsaved": "Unsaved changes — preview only",
+    "fps": "FPS",
+    "low": "Low",
+    "high": "High",
+    "slow": "Slow",
+    "fast": "Fast",
+    "rare": "Rare",
+    "often": "Often",
+    "hours": "h",
+    "save": "Save",
+    "delete": "Delete"
+  },
+  "onboarding": {
+    "title": "Welcome!",
+    "subtitle": "Choose the language for your panda companion.",
+    "continue": "Continue",
+    "hint": "You can change the language any time in Settings."
+  },
+  "home": {
+    "title": "Hello, panda friend",
+    "subtitle": "Your panda is living on the desktop. Here is what it is up to.",
+    "livePreview": "Live preview",
+    "behaviour": "Current behaviour",
+    "animation": "Current animation",
+    "status": "Panda status",
+    "quickActions": "Quick actions",
+    "pause": "Pause",
+    "resume": "Resume",
+    "show": "Show Panda",
+    "hide": "Hide Panda",
+    "display": "Display",
+    "actions": {
+      "jump": "Jump",
+      "sit": "Sit down",
+      "sleep": "Nap time",
+      "celebrate": "Celebrate",
+      "roll": "Roll",
+      "dropIn": "Drop from the sky",
+      "callHere": "Come to my cursor",
+      "feed": "Feed bamboo",
+      "chase": "Play catch",
+      "race": "Race the koala",
+      "tag": "Play tag",
+      "fight": "Pillow fight",
+      "hug": "Hug"
+    },
+    "hunger": "Hunger",
+    "onWindow": "On a window",
+    "feedHint": "Feed it before it gets grumpy!",
+    "mood": {
+      "full": "Full",
+      "peckish": "Peckish",
+      "hungry": "Hungry",
+      "starving": "Starving"
+    },
+    "favorites": "Favourite animations",
+    "randomFavorite": "Random favourite",
+    "noFavorites": "Star animations on the Animations page to see them here.",
+    "friendship": "Friendship",
+    "moodLabel": "Mood"
+  },
+  "status": {
+    "starting": "Waking up",
+    "active": "Active",
+    "paused": "Paused",
+    "hidden": "Hidden",
+    "sleeping": "Sleeping",
+    "fullscreen": "Hidden for full-screen app",
+    "dragging": "Being carried",
+    "offline": "Not running",
+    "carrying": "Carrying your cursor"
+  },
+  "state": {
+    "intro": "Arriving on the desktop",
+    "idle": "Relaxing",
+    "walk": "Exploring",
+    "run": "Running around",
+    "jump": "Jumping",
+    "fall": "Falling",
+    "land": "Landing",
+    "roll": "Rolling",
+    "somersaultF": "Somersault",
+    "somersaultB": "Backflip",
+    "sit": "Sitting",
+    "sleep": "Sleeping",
+    "stretch": "Stretching",
+    "lookAround": "Looking around",
+    "wakeUp": "Waking up",
+    "playful": "Playing",
+    "celebrate": "Celebrating",
+    "clickReact": "Reacting to you",
+    "surprised": "Surprised",
+    "dragged": "Being carried",
+    "preview": "Previewing",
+    "windowHop": "Hopping onto a window",
+    "chase": "Chasing the cursor",
+    "carry": "Carrying the cursor",
+    "eat": "Eating bamboo",
+    "sad": "A little sad",
+    "headShake": "Shaking its head"
+  },
+  "anim": {
+    "walk": {
+      "name": "Walking",
+      "desc": "Strolls along the bottom of the screen."
+    },
+    "run": {
+      "name": "Running",
+      "desc": "A quick dash across the desktop."
+    },
+    "jump": {
+      "name": "Jumping",
+      "desc": "Hops into the air with gravity."
+    },
+    "fall": {
+      "name": "Falling",
+      "desc": "Flailing pose while in the air."
+    },
+    "land": {
+      "name": "Landing",
+      "desc": "Squash and recover after touching the ground."
+    },
+    "roll": {
+      "name": "Rolling",
+      "desc": "Curls up and rolls like a ball."
+    },
+    "somersaultF": {
+      "name": "Forward somersault",
+      "desc": "A full forward flip."
+    },
+    "somersaultB": {
+      "name": "Backward somersault",
+      "desc": "A full backflip."
+    },
+    "breathe": {
+      "name": "Breathing",
+      "desc": "Gentle chest movement at all times."
+    },
+    "blink": {
+      "name": "Blinking",
+      "desc": "Natural random blinking."
+    },
+    "lookAround": {
+      "name": "Looking around",
+      "desc": "Turns its head to inspect the desktop."
+    },
+    "sit": {
+      "name": "Sitting",
+      "desc": "Sits down for a rest."
+    },
+    "sleep": {
+      "name": "Sleeping",
+      "desc": "Dozes off for a little nap."
+    },
+    "stretch": {
+      "name": "Stretching",
+      "desc": "A big full-body stretch and yawn."
+    },
+    "wakeUp": {
+      "name": "Waking up",
+      "desc": "Rubs its eyes after a nap."
+    },
+    "lookAtMouse": {
+      "name": "Looking at the mouse",
+      "desc": "Turns its head toward the cursor."
+    },
+    "eyesFollow": {
+      "name": "Following the cursor with its eyes",
+      "desc": "Eyes track the mouse pointer."
+    },
+    "clickReact": {
+      "name": "Reacting to clicks",
+      "desc": "A happy wiggle when you click it."
+    },
+    "surprised": {
+      "name": "Getting surprised",
+      "desc": "Startles when the cursor rushes close."
+    },
+    "playful": {
+      "name": "Playful reactions",
+      "desc": "A silly little dance."
+    },
+    "celebrate": {
+      "name": "Celebrating",
+      "desc": "Cheers with its arms up — also on double-click."
+    },
+    "windowHop": {
+      "name": "Window hopping",
+      "desc": "Jumps onto the top edge of open windows and walks on them."
+    },
+    "eat": {
+      "name": "Eating bamboo",
+      "desc": "Sits down and munches when you feed it."
+    },
+    "chaseCursor": {
+      "name": "Catching the cursor",
+      "desc": "Shake the mouse and the panda chases it — sometimes it catches it."
+    },
+    "dance": {
+      "name": "Dancing",
+      "desc": "Dances to the beat when music plays."
+    },
+    "wave": {
+      "name": "Waving",
+      "desc": "Waves hello or goodbye."
+    },
+    "lookAtUser": {
+      "name": "Looking at you",
+      "desc": "Turns to face you with a big smile."
+    },
+    "duoRace": {
+      "name": "Race with the koala",
+      "desc": "3-2-1 and a sprint across the screen."
+    },
+    "duoTag": {
+      "name": "Tag with the koala",
+      "desc": "Chase each other, tag — you're it!"
+    },
+    "duoFight": {
+      "name": "Pillow fight",
+      "desc": "A playful, harmless fight that ends in a hug."
+    },
+    "duoHug": {
+      "name": "Hug the koala",
+      "desc": "A warm hug between friends."
+    }
+  },
+  "kind": {
+    "action": "Autonomous action",
+    "layer": "Continuous layer",
+    "physics": "Physics driven",
+    "reaction": "Mouse reaction",
+    "transition": "Transition",
+    "duo": "With the koala"
+  },
+  "category": {
+    "all": "All",
+    "movement": "Movement",
+    "idle": "Idle",
+    "reactions": "Reactions"
+  },
+  "animations": {
+    "title": "Animation Control Center",
+    "subtitle": "Choose what your panda is allowed to do and how often.",
+    "searchPlaceholder": "Search animations…",
+    "colName": "Animation",
+    "colCategory": "Category",
+    "colFrequency": "Frequency",
+    "colAuto": "Autonomous",
+    "colEnabled": "Enabled",
+    "autoTooltip": "Allow the panda to perform this on its own",
+    "enabledTooltip": "Disabled animations are never triggered",
+    "previewTooltip": "Preview in the window",
+    "desktopTooltip": "Play once on the desktop panda",
+    "noResults": "No animations match your search.",
+    "count": "{enabled} of {total} enabled",
+    "globalTitle": "Global animation settings",
+    "movementSpeed": "Movement speed",
+    "jumpIntensity": "Jumping intensity",
+    "idleDuration": "Idle duration",
+    "randomBehaviour": "Random behaviour",
+    "randomBehaviourDesc": "When off, the panda cycles through its actions in a fixed order.",
+    "previewing": "Previewing: {name}",
+    "favorites": "Favourites",
+    "favorite": "Add to favourites",
+    "unfavorite": "Remove from favourites",
+    "onlyFavorites": "Only favourites",
+    "presets": "Animation presets",
+    "savePreset": "Save current selection",
+    "presetName": "Preset name",
+    "applyPreset": "Apply",
+    "deletePreset": "Delete",
+    "noPresets": "No presets yet."
+  },
+  "customize": {
+    "title": "Customization Studio",
+    "subtitle": "Make the panda truly yours. Changes preview live before you apply them.",
+    "colors": "Colors",
+    "presets": "Appearance presets",
+    "accessories": "Accessories",
+    "size": "Panda size",
+    "parts": {
+      "mainFur": "Main fur",
+      "secondaryFur": "Secondary fur",
+      "eye": "Eyes",
+      "nose": "Nose",
+      "paw": "Paws",
+      "ear": "Ears",
+      "belly": "Belly",
+      "tint": "Overall color theme"
+    },
+    "tintStrength": "Theme strength",
+    "hex": "HEX",
+    "rgb": "RGB",
+    "palette": "Preset palette",
+    "picker": "Color picker",
+    "resetOriginal": "Reset to original",
+    "invalidHex": "Enter a valid HEX color, e.g. #1C1C20",
+    "preset": {
+      "classic": "Classic Panda",
+      "snow": "Snow Panda",
+      "dark": "Dark Panda",
+      "cream": "Cream Panda",
+      "pastel": "Pastel Panda",
+      "custom": "Custom Panda"
+    },
+    "accGroup": {
+      "collars": "Collars",
+      "hats": "Small hats",
+      "glasses": "Glasses",
+      "scarves": "Scarves",
+      "decor": "Cute decorations",
+      "clothing": "Clothing"
+    },
+    "acc": {
+      "collarRed": "Red collar",
+      "collarBell": "Collar with bell",
+      "collarBamboo": "Bamboo collar",
+      "hatParty": "Party hat",
+      "hatBeanie": "Beanie",
+      "hatTop": "Tiny top hat",
+      "glassesRound": "Round glasses",
+      "sunglasses": "Sunglasses",
+      "scarfRed": "Red scarf",
+      "scarfStriped": "Striped scarf",
+      "bow": "Ribbon bow",
+      "flower": "Flower",
+      "bamboo": "Bamboo snack",
+      "bowtie": "Bow tie",
+      "hoodie": "Bamboo hoodie",
+      "cape": "Hero cape",
+      "crown": "Little crown",
+      "headphones": "Headphones"
+    },
+    "slotNote": "Items in the same slot replace each other.",
+    "locked": "Unlocks at friendship level {n}"
+  },
+  "behaviour": {
+    "title": "Behaviour",
+    "subtitle": "Tune the personality of your panda.",
+    "presets": "Personality presets",
+    "preset": {
+      "calm": "Calm",
+      "normal": "Normal",
+      "playful": "Playful",
+      "custom": "Custom"
+    },
+    "presetDesc": {
+      "calm": "Mostly sitting, sleeping and looking around.",
+      "normal": "Balanced movement and reactions.",
+      "playful": "More running, jumping and rolling."
+    },
+    "autonomous": "Autonomous behaviour",
+    "autonomousDesc": "Let the panda decide what to do by itself.",
+    "sectionMovement": "Movement",
+    "sectionRhythm": "Rhythm",
+    "sectionInteraction": "Interaction",
+    "walkSpeed": "Walking speed",
+    "runSpeed": "Running speed",
+    "jumpFrequency": "Jump frequency",
+    "randomMovementFrequency": "Random movement frequency",
+    "sleepFrequency": "Sleep frequency",
+    "idleDuration": "Idle duration",
+    "mouseSensitivity": "Mouse sensitivity",
+    "reactionIntensity": "Reaction intensity",
+    "sectionFun": "Fun & interaction",
+    "speech": "Speech bubbles",
+    "speechDesc": "The panda says little things in your language.",
+    "speechFrequency": "How chatty",
+    "windowWalking": "Walk on windows",
+    "windowWalkingDesc": "Jumps onto the top edges of open windows and rides along when you move them.",
+    "cursorCatch": "Catch the cursor",
+    "cursorCatchDesc": "Shake the mouse to start a chase. If caught, the cursor is carried for a few seconds — shake hard, click the panda or press Esc to break free.",
+    "catchChance": "Catch chance",
+    "carryDuration": "Carry time",
+    "hunger": "Hunger & feeding",
+    "hungerDesc": "The panda gets hungry over time and loves bamboo.",
+    "hungerHours": "Hungry again after",
+    "timeOfDay": "Time-of-day reactions",
+    "timeOfDayDesc": "Morning greetings, yawns late at night.",
+    "modeTitle": "Behaviour mode",
+    "modes": {
+      "balanced": "Balanced",
+      "autonomous": "Autonomous",
+      "interactive": "Interactive"
+    },
+    "modeDesc": {
+      "balanced": "A mix of independent life and interaction, occasional chats.",
+      "autonomous": "Richer daily routine and more varied behaviour by itself.",
+      "interactive": "Focuses on your commands and messages, stays mostly still."
+    },
+    "sectionLife": "Living systems",
+    "mood": "Mood system",
+    "moodDesc": "A simulated mood that gently colours faces, walking and replies.",
+    "friendship": "Friendship system",
+    "friendshipDesc": "Levels that grow with your shared interaction history.",
+    "resetFriendship": "Reset friendship",
+    "resetFriendshipConfirm": "Reset the friendship level to the beginning?",
+    "journal": "Panda Journal",
+    "journalDesc": "Keep a journal of milestones and approved memories.",
+    "autoJournal": "Automatic journal entries",
+    "sectionProactive": "Proactive conversation",
+    "proactive": "Proactive conversation",
+    "proactiveDesc": "Panda sometimes says hello, asks how you are or shares a fun comment.",
+    "proactiveFrequency": "Frequency",
+    "quietHours": "Quiet hours",
+    "quietFrom": "From",
+    "quietTo": "To",
+    "dnd": "Do Not Disturb",
+    "dndDesc": "No proactive messages at all.",
+    "maxPerDay": "Maximum per day",
+    "welcomeBack": "Greet me when I come back",
+    "sectionDrag": "Drag & drop",
+    "drag": "Allow dragging",
+    "dragReactions": "Reactions when picked up",
+    "sectionDesktop": "Desktop awareness",
+    "avoidLeft": "Keep away from the left edge",
+    "avoidRight": "Keep away from the right edge",
+    "desktopDesc": "Safe zones the panda will not walk into (for example over desktop icons).",
+    "musicDance": "Dance to music",
+    "musicDanceDesc": "Dances when sound plays on this computer (only the volume level is read).",
+    "musicSensitivity": "Music sensitivity",
+    "testProactive": "Say something now"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Language, system integration and performance.",
+    "sectionGeneral": "General",
+    "language": "Language",
+    "languageDesc": "Applied immediately everywhere.",
+    "theme": "Interface theme",
+    "themes": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "startWithWindows": "Start with Windows",
+    "startWithWindowsDesc": "Launch the panda quietly when you sign in.",
+    "sectionMonitors": "Multiple monitors",
+    "roam": "Roam across monitors",
+    "roamDesc": "Allow the panda to walk from one screen to the next.",
+    "startDisplay": "Start on",
+    "startDisplays": {
+      "primary": "Primary display",
+      "cursor": "Display with the cursor"
+    },
+    "displaysFound": "{n} display(s) detected",
+    "sectionPerformance": "Performance",
+    "fpsLimit": "FPS limit",
+    "renderQuality": "Render quality",
+    "qualities": {
+      "low": "Low (battery saver)",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "idleFpsSaver": "Power saving while resting",
+    "idleFpsSaverDesc": "Lowers the frame rate while the panda sits or sleeps.",
+    "sectionOverlay": "Overlay behaviour",
+    "alwaysOnTop": "Keep above other windows",
+    "reassertTopmost": "Re-assert top position periodically",
+    "hideOnFullscreen": "Hide during full-screen apps and games",
+    "hideOnFullscreenDesc": "The panda steps aside while you game or present.",
+    "sectionNotifications": "Notifications",
+    "notifications": "Enable notifications",
+    "notifyTray": "Tell me when the app keeps running in the tray",
+    "notifyFullscreen": "Tell me when the panda hides for a full-screen app",
+    "sectionReset": "Reset",
+    "reset": "Reset application settings",
+    "resetDesc": "Restores every setting except the language.",
+    "resetConfirm": "Reset all settings to their defaults? This cannot be undone.",
+    "resetDone": "All settings were reset.",
+    "openDataFolder": "Open data folder",
+    "notifyHungry": "Tell me when the panda is hungry"
+  },
+  "about": {
+    "title": "About",
+    "version": "Version {v}",
+    "description": "PANDA DESKTOP PET is a living 3D desktop companion for Windows 11. A rigged panda walks, jumps, rolls, naps and reacts to you, right on top of your desktop.",
+    "featuresTitle": "What's inside",
+    "features": [
+      "Real-time 3D panda with a bone rig and facial expressions",
+      "Physics with gravity, bounces and screen-edge collisions",
+      "Behaviour state machine with three personality presets",
+      "Transparent, click-through overlay on every monitor",
+      "Customization studio with colors, presets and accessories",
+      "Azerbaijani, Turkish, Russian and English"
+    ],
+    "techTitle": "Technology",
+    "dataTitle": "Your data",
+    "dataDesc": "Settings are stored only on this computer.",
+    "licence": "MIT licence"
+  },
+  "tray": {
+    "tooltip": "PANDA DESKTOP PET",
+    "open": "Open Control Center",
+    "show": "Show Panda",
+    "hide": "Hide Panda",
+    "pause": "Pause",
+    "resume": "Resume",
+    "settings": "Settings",
+    "exit": "Exit",
+    "feed": "Feed bamboo",
+    "talk": "Talk to {name}"
+  },
+  "notify": {
+    "trayTitle": "The panda is still here",
+    "trayBody": "PANDA DESKTOP PET keeps running in the system tray. Right-click the tray icon for options.",
+    "fullscreenTitle": "Panda is taking a break",
+    "fullscreenBody": "A full-screen app is active, so the panda hid itself. It will be back afterwards.",
+    "hungryTitle": "Your panda is hungry",
+    "hungryBody": "Give it some bamboo from the tray menu or the Control Center."
+  },
+  "errors": {
+    "webgl": "3D graphics are not available on this computer. Please update your graphics driver.",
+    "saveFailed": "Settings could not be saved.",
+    "loadFailed": "Saved settings were damaged and have been reset.",
+    "autostartFailed": "Could not change the Windows startup setting.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "speech": {
+    "greetMorning": [
+      "Good morning! ☀️",
+      "Morning! Did you sleep well?",
+      "Rise and shine!"
+    ],
+    "greetAfternoon": [
+      "Good afternoon!",
+      "Hi there! Lunch break?",
+      "Hello again!"
+    ],
+    "greetEvening": [
+      "Good evening!",
+      "Evening already? Time flies!",
+      "Hey! Long day?"
+    ],
+    "greetNight": [
+      "It's so late… we should sleep.",
+      "Night owl, huh?",
+      "Psst… it's past midnight."
+    ],
+    "idle": [
+      "What are we doing today?",
+      "I like it here.",
+      "La-la-la…",
+      "Is that a bamboo icon?",
+      "You're doing great!",
+      "*happy panda noises*"
+    ],
+    "hungry": [
+      "I'm a little hungry…",
+      "Is there any bamboo?",
+      "My tummy is rumbling."
+    ],
+    "starving": [
+      "Bamboo… please!",
+      "So hungry…",
+      "Feed me? 🥺"
+    ],
+    "fed": [
+      "Nom nom nom!",
+      "Bamboo! My favourite!",
+      "Yummy!"
+    ],
+    "full": [
+      "I'm full, thank you!",
+      "No more, I'm stuffed!"
+    ],
+    "sleepy": [
+      "*yawn*",
+      "So sleepy…",
+      "Bedtime soon?"
+    ],
+    "dragged": [
+      "Wheee!",
+      "Where are we going?",
+      "Hey, put me down!"
+    ],
+    "chaseStart": [
+      "Ooh, what's that?!",
+      "I'll get you!",
+      "Come here, little cursor!"
+    ],
+    "missed": [
+      "Almost!",
+      "So fast!",
+      "Hmph!"
+    ],
+    "caught": [
+      "Got it!",
+      "Mine now!",
+      "Ha! Caught you!"
+    ],
+    "release": [
+      "Okay, here you go!",
+      "Fine, take it back.",
+      "That was fun!"
+    ],
+    "escaped": [
+      "Hey! It escaped!",
+      "Come back!"
+    ],
+    "gaveUp": [
+      "Too quick for me…",
+      "I give up… for now."
+    ],
+    "windowTop": [
+      "Nice view from up here!",
+      "I'm on top of the world!",
+      "Don't close this one!"
+    ],
+    "dance": [
+      "Ooh, I love this song! 🎵",
+      "Music! Let's dance!",
+      "Can't stop the groove!"
+    ],
+    "danceEnd": [
+      "That was fun! 🎶",
+      "Encore! Encore!"
+    ],
+    "raceStart": [
+      "Race you to the other side!",
+      "Ready… steady…"
+    ],
+    "go": [
+      "GO! 🏁"
+    ],
+    "raceWin": [
+      "I won! 🏆",
+      "Fastest bear in town!"
+    ],
+    "raceLose": [
+      "So close…",
+      "Next time I'll win!"
+    ],
+    "tagStart": [
+      "Let's play tag!",
+      "Catch me if you can!"
+    ],
+    "tagIt": [
+      "Tag! You're it!",
+      "Got you!"
+    ],
+    "tagEnd": [
+      "That was so fun! 😄",
+      "Again tomorrow!"
+    ],
+    "fightStart": [
+      "Pillow fight! 🛏️",
+      "En garde!"
+    ],
+    "fightWin": [
+      "Victory! 💪",
+      "Ha-ha, I win!"
+    ],
+    "fightLose": [
+      "Ooh… the stars are spinning ✨",
+      "Okay, okay, you win!"
+    ],
+    "hug": [
+      "Friends forever! 💛",
+      "Group hug!"
+    ],
+    "koalaHello": [
+      "G'day, panda! 🐨",
+      "Hi friend! Mind if I join?"
+    ],
+    "pandaHello": [
+      "Koko! You came! 🐼",
+      "Hi Koko!"
+    ],
+    "gameStart": [
+      "Let's play! 🎮",
+      "I'm cheering for you!"
+    ],
+    "gameRecord": [
+      "New record! You're amazing! 🏆",
+      "Wow, a new best!"
+    ],
+    "gameEnd": [
+      "Good game! 👏",
+      "One more round?"
+    ]
+  },
+  "identity": {
+    "intro": "Hi! I'm a panda, but I don't have a name yet. What would you like to call me?",
+    "namingTitle": "Give your panda a name",
+    "namingSubtitle": "This name is permanent and will be remembered after restarts.",
+    "namePlaceholder": "For example: Miko",
+    "confirm": "Yes, that's my name!",
+    "confirmPrompt": "{name}? What a lovely name! Shall I keep it? 🐼",
+    "thanks": "{name}! I love it — from now on I'm {name}! 🎉",
+    "renameRefuse": "My name is {name} 🐼 Names can only be changed in Settings → Identity.",
+    "later": "Later",
+    "rename": "Rename",
+    "renameConfirm": "Change the panda's name to “{name}”?",
+    "nameLabel": "Name",
+    "character": "Character",
+    "characterPanda": "Panda",
+    "personality": "Personality",
+    "styles": {
+      "playful": "Playful",
+      "gentle": "Gentle",
+      "witty": "Witty"
+    },
+    "errors": {
+      "empty": "Please type a name.",
+      "tooLong": "The name is too long (max 24 characters).",
+      "invalid": "Use letters, numbers, spaces, - or ' only."
+    },
+    "unnamed": "No name yet"
+  },
+  "ai": {
+    "ok": "On it! 🐼",
+    "remembered": "Got it, I'll remember that! 🐼",
+    "error": "Oops, my little panda brain got tangled. Could you try again?",
+    "offline": {
+      "disabled": "AI conversation is turned off, but I can still do tricks — try “jump” or “dance”!",
+      "notInstalled": "I can't think in words yet — Ollama is not installed. I can still follow commands like “jump”, “sit” or “dance”!",
+      "notRunning": "My talking brain (Ollama) isn't running right now. Commands like “jump” or “dance” still work!",
+      "noModel": "Ollama is running but has no model yet. Download one in Settings → AI and we can chat!"
+    },
+    "title": "Chat with {name}",
+    "newChat": "New chat",
+    "history": "Conversations",
+    "untitled": "New conversation",
+    "placeholder": "Write a message…",
+    "send": "Send",
+    "stop": "Stop",
+    "empty": "Say hi to {name}! You can chat, or give commands like “jump”, “dance” or “remember: I like tea”.",
+    "deleteChat": "Delete conversation",
+    "deleteConfirm": "Delete this conversation? Long-term memories and Panda's identity are kept.",
+    "saveMoment": "Save to journal",
+    "savedMoment": "Saved to the journal",
+    "provider": "Provider",
+    "providerName": "Ollama (local, free)",
+    "status": "Status",
+    "model": "Model",
+    "server": "Server address",
+    "states": {
+      "ready": "Ready",
+      "notInstalled": "Ollama is not installed",
+      "notRunning": "Ollama is installed but not running",
+      "noModel": "No model downloaded",
+      "checking": "Checking…"
+    },
+    "install": "Download Ollama",
+    "start": "Start Ollama",
+    "refresh": "Check again",
+    "pullHint": "Then download a model in a terminal, for example: ollama pull {model}",
+    "enabled": "AI conversation",
+    "enabledDesc": "Uses Ollama on this computer. Nothing is sent to the internet.",
+    "temperature": "Creativity",
+    "bubbleReplies": "Show replies in the speech bubble",
+    "memory": "Remember the conversation context",
+    "facts": "Long-term memory",
+    "factsDesc": "Things you asked {name} to remember (say “remember: …”).",
+    "noFacts": "Nothing saved yet.",
+    "clearChats": "Delete all conversations",
+    "clearChatsConfirm": "Delete every conversation? Long-term memories, name and personality are kept.",
+    "thinking": "{name} is thinking…",
+    "you": "You",
+    "offlineBadge": "Offline mode"
+  },
+  "life": {
+    "mood": "Mood",
+    "friendship": "Friendship",
+    "level": "Level {n}",
+    "toNext": "{pts} / {next} points",
+    "maxLevel": "Highest level reached",
+    "levels": {
+      "0": "New friends",
+      "1": "Acquaintances",
+      "2": "Buddies",
+      "3": "Good friends",
+      "4": "Best friends",
+      "5": "Bamboo soulmates"
+    },
+    "moods": {
+      "happy": "Happy",
+      "curious": "Curious",
+      "sleepy": "Sleepy",
+      "excited": "Excited",
+      "relaxed": "Relaxed",
+      "surprised": "Surprised",
+      "playful": "Playful",
+      "neutral": "Neutral"
+    },
+    "levelUp": "We're now “{level}”! 🎉",
+    "friendshipNote": "Friendship reflects how much you've played and talked together.",
+    "daysTogether": "{n} day(s) together"
+  },
+  "journal": {
+    "title": "Panda Journal",
+    "subtitle": "Milestones, memories you approved and activity — stored only on this computer.",
+    "empty": "The journal is empty for now.",
+    "clear": "Clear journal",
+    "clearConfirm": "Delete every journal entry?",
+    "delete": "Delete entry",
+    "filters": {
+      "all": "All",
+      "milestone": "Milestones",
+      "memory": "Memories",
+      "moment": "Moments",
+      "activity": "Activity",
+      "friendship": "Friendship"
+    },
+    "named": "I got my name: {name}!",
+    "renamed": "My new name is {name}.",
+    "friendshipLevel": "Friendship level {level} reached!",
+    "memory": "I promised to remember this",
+    "moment": "A moment worth keeping",
+    "firstMeal": "First bamboo meal 🎋",
+    "firstCatch": "Caught the cursor for the first time!",
+    "firstDance": "First dance to your music 🎵",
+    "firstWindow": "Climbed onto a window for the first time",
+    "daily": "Yesterday: {walks} walks, {jumps} jumps, {meals} meals, {dances} dances, {chats} chat messages.",
+    "settings": "Journal settings",
+    "gameRecord": "New record in {game}: {score}"
+  },
+  "proactive": {
+    "hello": [
+      "Hey friend! Just saying hi 🐼",
+      "Hi! I'm right here if you need me.",
+      "Hello hello! 👋"
+    ],
+    "howAreYou": [
+      "How are you doing today?",
+      "How's your day going so far?",
+      "Everything okay over there?"
+    ],
+    "funny": [
+      "I tried to eat the Start button. It wasn't bamboo. 😅",
+      "Fun fact: I'm 0% bear, 100% cuddly. Wait…",
+      "Do windows count as trees? Asking for a panda."
+    ],
+    "topic": [
+      "What's your favourite song right now?",
+      "If you could have any animal as a pet, what would it be?",
+      "Want to hear a panda fact? We eat for about 12 hours a day!"
+    ],
+    "welcomeBack": [
+      "Welcome back! I missed you 🐼",
+      "You're back! Did you bring bamboo?",
+      "Yay, you're back!"
+    ]
+  },
+  "companion": {
+    "title": "Koala friend",
+    "enabled": "Koala companion",
+    "desc": "Koko the koala lives on the desktop too and plays with the panda.",
+    "frequency": "How often they play together",
+    "race": "Races",
+    "tag": "Tag",
+    "fight": "Pillow fights",
+    "hug": "Hugs"
+  },
+  "games": {
+    "title": "Mini games",
+    "subtitle": "Play right here in this panel — the desktop stays free. Your panda cheers you on.",
+    "best": "Best",
+    "start": "Start",
+    "back": "Back",
+    "ready": "Ready",
+    "score": "Score",
+    "final": "Result: {score}",
+    "newRecord": "New record! The panda saved it to the journal.",
+    "catch": {
+      "name": "Bamboo Catch",
+      "desc": "Catch falling bamboo, avoid the rocks.",
+      "how": "Move with the mouse or ← →. Golden bamboo = 3 points. 3 lives, 45 seconds."
+    },
+    "memory": {
+      "name": "Memory Match",
+      "desc": "Find all 8 pairs in as few moves as possible.",
+      "how": "Turn two cards per move. Fewer moves is better."
+    },
+    "reaction": {
+      "name": "Panda Reflex",
+      "desc": "Click the moment the panda appears.",
+      "how": "Wait for green, then click as fast as you can. 5 rounds, average time.",
+      "wait": "Wait for the panda…",
+      "now": "NOW!",
+      "early": "Too early! 🙈"
+    },
+    "ball": {
+      "name": "Keepy-uppy",
+      "desc": "Keep the panda ball in the air.",
+      "how": "Click the ball to kick it up. Don't let it touch the grass!",
+      "tap": "Click the ball to start"
+    }
+  },
+  "focus": {
+    "title": "Focus & reminders",
+    "subtitle": "A Pomodoro timer and gentle reminders. During focus the panda keeps quiet.",
+    "settings": "Timer settings",
+    "work": "Focus length",
+    "shortBreak": "Short break",
+    "longBreak": "Long break",
+    "longEvery": "Long break after every",
+    "autoBreak": "Start breaks automatically",
+    "quietPanda": "Quiet panda while focusing",
+    "quietPandaDesc": "No chatter, no games, calm behaviour — it just keeps you company.",
+    "start": "Start focus",
+    "takeBreak": "Take a break",
+    "pause": "Pause",
+    "resume": "Resume",
+    "skip": "Skip",
+    "stop": "Stop",
+    "paused": "paused",
+    "min": "min",
+    "phases": {
+      "idle": "Ready to focus",
+      "work": "Focus",
+      "short": "Short break",
+      "long": "Long break"
+    },
+    "cycles": "Completed focus sessions: {n}",
+    "breakNow": "Time for a short break! Stretch with me 🧘",
+    "longBreakNow": "Great work! Time for a longer break 🎉",
+    "backToWork": "Break's over — let's focus again! 💪",
+    "notifyBreakTitle": "Break time",
+    "notifyBreakBody": "Your focus session is done. Take a short break!",
+    "notifyWorkTitle": "Back to focus",
+    "notifyWorkBody": "The break is over."
+  },
+  "reminders": {
+    "title": "Reminders",
+    "water": "Drink water",
+    "waterDesc": "A friendly nudge to stay hydrated.",
+    "eyes": "Rest your eyes (20-20-20)",
+    "eyesDesc": "Look 20 feet away for 20 seconds.",
+    "stretch": "Stretch",
+    "stretchDesc": "Stand up and move a little (skipped during focus).",
+    "every": "Every",
+    "custom": "My reminders",
+    "textPlaceholder": "For example: Call mum",
+    "daily": "Daily",
+    "once": "Once",
+    "add": "Add",
+    "none": "No reminders yet.",
+    "say": {
+      "water": "Sip of water time! 💧",
+      "eyes": "Look far away for 20 seconds 👀",
+      "stretch": "Let's stretch together! 🙆"
+    }
+  }
+}

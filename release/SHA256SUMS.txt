@@ -1,0 +1,2 @@
+c9ec21f7fb6b1878d0db288f87f50551fbc068cdbb2048976f9c86daf0dad4d5  PandaDesktopPet-Portable-1.2.0.exe
+ab275c338d7e707384298a50d2562173a09ed1ee5a1e47189af75bc0a7bbb033  PandaDesktopPet-Setup-1.2.0.exe

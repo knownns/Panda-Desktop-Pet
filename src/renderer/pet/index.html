@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:">
+  <title>Panda</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+    canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; outline: none; }
+    body.grab canvas { cursor: grab; }
+    body.dragging canvas { cursor: grabbing; }
+    #bubble {
+      position: absolute; left: 0; top: 0; z-index: 2; pointer-events: none;
+      padding: 5px 10px; border-radius: 12px; background: #FFFFFF; color: #1C1C20;
+      font: 600 12.5px/1.25 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22), 0 0 0 1px rgba(0, 0, 0, 0.06);
+      width: max-content; text-align: center; overflow-wrap: anywhere;
+      display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
+      opacity: 0; transform: translateY(6px) scale(0.92); transform-origin: var(--tail, 50%) 100%;
+      transition: opacity 0.18s ease, transform 0.22s cubic-bezier(.3,1.5,.6,1);
+    }
+    #bubble.show { opacity: 1; transform: none; }
+    #bubble::after {
+      content: ""; position: absolute; bottom: -6px; left: calc(var(--tail, 50%) - 6px);
+      border: 6px solid transparent; border-bottom: 0; border-top-color: #FFFFFF;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <div id="bubble" aria-live="polite"><span></span></div>
+  <script type="module" src="./pet.js"></script>
+</body>
+</html>

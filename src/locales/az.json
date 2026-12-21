@@ -1,0 +1,986 @@
+{
+  "app": {
+    "name": "PANDA DESKTOP PET",
+    "tagline": "Masaüstünüzdə yaşayan balaca panda",
+    "controlCenter": "Panda İdarəetmə Mərkəzi"
+  },
+  "nav": {
+    "home": "Ana səhifə",
+    "customize": "Pandanı fərdiləşdir",
+    "animations": "Animasiyalar",
+    "behaviour": "Davranış",
+    "settings": "Parametrlər",
+    "about": "Haqqında",
+    "chat": "Söhbət",
+    "journal": "Gündəlik",
+    "focus": "Fokus",
+    "games": "Oyunlar"
+  },
+  "window": {
+    "minimize": "Kiçilt",
+    "maximize": "Böyüt",
+    "close": "Sistem panelinə gizlət"
+  },
+  "common": {
+    "apply": "Dəyişiklikləri tətbiq et",
+    "reset": "Sıfırla",
+    "cancel": "Ləğv et",
+    "confirm": "Təsdiqlə",
+    "preview": "Önizləmə",
+    "playOnDesktop": "Masaüstündə oynat",
+    "enabled": "Aktiv",
+    "on": "Açıq",
+    "off": "Bağlı",
+    "search": "Axtar",
+    "selectAll": "Hamısını seç",
+    "deselectAll": "Seçimi ləğv et",
+    "seconds": "san",
+    "saved": "Yadda saxlanıldı",
+    "applied": "Dəyişikliklər pandaya tətbiq edildi",
+    "unsaved": "Tətbiq edilməyib — yalnız önizləmə",
+    "fps": "FPS",
+    "low": "Aşağı",
+    "high": "Yüksək",
+    "slow": "Yavaş",
+    "fast": "Sürətli",
+    "rare": "Nadir",
+    "often": "Tez-tez",
+    "hours": "saat",
+    "save": "Saxla",
+    "delete": "Sil"
+  },
+  "onboarding": {
+    "title": "Xoş gəlmisiniz!",
+    "subtitle": "Panda dostunuz üçün dil seçin.",
+    "continue": "Davam et",
+    "hint": "Dili istənilən vaxt Parametrlər bölməsində dəyişə bilərsiniz."
+  },
+  "home": {
+    "title": "Salam, panda dostu",
+    "subtitle": "Pandanız masaüstündə yaşayır. Hazırda nə etdiyinə baxın.",
+    "livePreview": "Canlı önizləmə",
+    "behaviour": "Hazırkı davranış",
+    "animation": "Hazırkı animasiya",
+    "status": "Pandanın vəziyyəti",
+    "quickActions": "Sürətli əməliyyatlar",
+    "pause": "Fasilə",
+    "resume": "Davam et",
+    "show": "Pandanı göstər",
+    "hide": "Pandanı gizlət",
+    "display": "Ekran",
+    "actions": {
+      "jump": "Tullan",
+      "sit": "Otur",
+      "sleep": "Yatmaq vaxtı",
+      "celebrate": "Bayram et",
+      "roll": "Yuvarlan",
+      "dropIn": "Göydən düş",
+      "callHere": "Kursora gəl",
+      "feed": "Bambuk ver",
+      "chase": "Tutmaca oyna",
+      "race": "Koala ilə yarış",
+      "tag": "Tutmaca oyna",
+      "fight": "Yastıq döyüşü",
+      "hug": "Qucaqlaş"
+    },
+    "hunger": "Aclıq",
+    "onWindow": "Pəncərənin üstündə",
+    "feedHint": "Əsəbiləşmədən onu yemləyin!",
+    "mood": {
+      "full": "Toxdur",
+      "peckish": "Bir az acıb",
+      "hungry": "Acdır",
+      "starving": "Çox acdır"
+    },
+    "favorites": "Sevimli animasiyalar",
+    "randomFavorite": "Təsadüfi sevimli",
+    "noFavorites": "Burada görmək üçün Animasiyalar səhifəsində ulduz qoyun.",
+    "friendship": "Dostluq",
+    "moodLabel": "Əhval"
+  },
+  "status": {
+    "starting": "Oyanır",
+    "active": "Aktiv",
+    "paused": "Fasilədə",
+    "hidden": "Gizlədilib",
+    "sleeping": "Yatır",
+    "fullscreen": "Tam ekran tətbiqi üçün gizlənib",
+    "dragging": "Daşınır",
+    "offline": "İşləmir",
+    "carrying": "Kursorunuzu daşıyır"
+  },
+  "state": {
+    "intro": "Masaüstünə gəlir",
+    "idle": "Dincəlir",
+    "walk": "Kəşf edir",
+    "run": "Qaçır",
+    "jump": "Tullanır",
+    "fall": "Düşür",
+    "land": "Yerə enir",
+    "roll": "Yuvarlanır",
+    "somersaultF": "Mayallaq aşır",
+    "somersaultB": "Arxaya mayallaq",
+    "sit": "Oturur",
+    "sleep": "Yatır",
+    "stretch": "Gərnəşir",
+    "lookAround": "Ətrafa baxır",
+    "wakeUp": "Oyanır",
+    "playful": "Oynayır",
+    "celebrate": "Bayram edir",
+    "clickReact": "Sizə reaksiya verir",
+    "surprised": "Təəccüblənib",
+    "dragged": "Daşınır",
+    "preview": "Önizləmə",
+    "windowHop": "Pəncərəyə tullanır",
+    "chase": "Kursoru qovur",
+    "carry": "Kursoru daşıyır",
+    "eat": "Bambuk yeyir",
+    "sad": "Bir az kədərlidir",
+    "headShake": "Başını yelləyir"
+  },
+  "anim": {
+    "walk": {
+      "name": "Yerimək",
+      "desc": "Ekranın aşağısı boyunca gəzişir."
+    },
+    "run": {
+      "name": "Qaçmaq",
+      "desc": "Masaüstündə sürətli qaçış."
+    },
+    "jump": {
+      "name": "Tullanmaq",
+      "desc": "Cazibə qüvvəsi ilə havaya tullanır."
+    },
+    "fall": {
+      "name": "Düşmək",
+      "desc": "Havada olarkən əl-qol atır."
+    },
+    "land": {
+      "name": "Yerə enmək",
+      "desc": "Yerə toxunduqdan sonra sıxılıb düzəlir."
+    },
+    "roll": {
+      "name": "Yuvarlanmaq",
+      "desc": "Top kimi bükülüb yuvarlanır."
+    },
+    "somersaultF": {
+      "name": "İrəli mayallaq",
+      "desc": "Tam irəli çevrilmə."
+    },
+    "somersaultB": {
+      "name": "Geri mayallaq",
+      "desc": "Tam arxaya çevrilmə."
+    },
+    "breathe": {
+      "name": "Nəfəs almaq",
+      "desc": "Daim yumşaq sinə hərəkəti."
+    },
+    "blink": {
+      "name": "Göz qırpmaq",
+      "desc": "Təbii, təsadüfi göz qırpma."
+    },
+    "lookAround": {
+      "name": "Ətrafa baxmaq",
+      "desc": "Başını çevirib masaüstünü nəzərdən keçirir."
+    },
+    "sit": {
+      "name": "Oturmaq",
+      "desc": "Dincəlmək üçün oturur."
+    },
+    "sleep": {
+      "name": "Yatmaq",
+      "desc": "Qısa yuxuya gedir."
+    },
+    "stretch": {
+      "name": "Gərnəşmək",
+      "desc": "Bütün bədəni ilə gərnəşib əsnəyir."
+    },
+    "wakeUp": {
+      "name": "Oyanmaq",
+      "desc": "Yuxudan sonra gözlərini ovuşdurur."
+    },
+    "lookAtMouse": {
+      "name": "Siçana baxmaq",
+      "desc": "Başını kursora tərəf çevirir."
+    },
+    "eyesFollow": {
+      "name": "Gözləri ilə kursoru izləmək",
+      "desc": "Gözlər siçan göstəricisini izləyir."
+    },
+    "clickReact": {
+      "name": "Kliklərə reaksiya",
+      "desc": "Klikləyəndə sevinclə qıvrılır."
+    },
+    "surprised": {
+      "name": "Təəccüblənmək",
+      "desc": "Kursor sürətlə yaxınlaşanda diksinir."
+    },
+    "playful": {
+      "name": "Oynaq reaksiyalar",
+      "desc": "Gülməli kiçik rəqs."
+    },
+    "celebrate": {
+      "name": "Bayram etmək",
+      "desc": "Əllərini qaldırıb sevinir — iki dəfə klikdə də."
+    },
+    "windowHop": {
+      "name": "Pəncərələrə tullanmaq",
+      "desc": "Açıq pəncərələrin üst kənarına tullanır və üstündə gəzir."
+    },
+    "eat": {
+      "name": "Bambuk yemək",
+      "desc": "Onu yemləyəndə oturub ləzzətlə yeyir."
+    },
+    "chaseCursor": {
+      "name": "Kursoru tutmaq",
+      "desc": "Siçanı silkələyin, panda onu qovsun — bəzən tutur da."
+    },
+    "dance": {
+      "name": "Rəqs etmək",
+      "desc": "Musiqi çalanda ritmə uyğun rəqs edir."
+    },
+    "wave": {
+      "name": "Əl yelləmək",
+      "desc": "Salam və ya sağollaşma üçün əl yelləyir."
+    },
+    "lookAtUser": {
+      "name": "Sənə baxmaq",
+      "desc": "Gülümsəyərək üzünü sənə çevirir."
+    },
+    "duoRace": {
+      "name": "Koala ilə yarış",
+      "desc": "3-2-1 və ekranın o başına qaçış."
+    },
+    "duoTag": {
+      "name": "Koala ilə tutmaca",
+      "desc": "Bir-birini qovurlar — tutdum, növbə səndədir!"
+    },
+    "duoFight": {
+      "name": "Yastıq döyüşü",
+      "desc": "Qucaqlaşma ilə bitən zarafat döyüşü."
+    },
+    "duoHug": {
+      "name": "Koalanı qucaqla",
+      "desc": "Dostlar arasında isti qucaqlaşma."
+    }
+  },
+  "kind": {
+    "action": "Müstəqil hərəkət",
+    "layer": "Davamlı qat",
+    "physics": "Fizika ilə idarə olunur",
+    "reaction": "Siçan reaksiyası",
+    "transition": "Keçid",
+    "duo": "Koala ilə"
+  },
+  "category": {
+    "all": "Hamısı",
+    "movement": "Hərəkət",
+    "idle": "Boş vaxt",
+    "reactions": "Reaksiyalar"
+  },
+  "animations": {
+    "title": "Animasiya İdarəetmə Mərkəzi",
+    "subtitle": "Pandanın nə edə biləcəyini və nə qədər tez-tez edəcəyini seçin.",
+    "searchPlaceholder": "Animasiya axtar…",
+    "colName": "Animasiya",
+    "colCategory": "Kateqoriya",
+    "colFrequency": "Tezlik",
+    "colAuto": "Müstəqil",
+    "colEnabled": "Aktiv",
+    "autoTooltip": "Panda bunu öz-özünə edə bilsin",
+    "enabledTooltip": "Deaktiv animasiyalar heç vaxt işə düşmür",
+    "previewTooltip": "Pəncərədə önizlə",
+    "desktopTooltip": "Masaüstü pandada bir dəfə oynat",
+    "noResults": "Axtarışa uyğun animasiya tapılmadı.",
+    "count": "{total} animasiyadan {enabled} aktivdir",
+    "globalTitle": "Ümumi animasiya parametrləri",
+    "movementSpeed": "Hərəkət sürəti",
+    "jumpIntensity": "Tullanma gücü",
+    "idleDuration": "Boş dayanma müddəti",
+    "randomBehaviour": "Təsadüfi davranış",
+    "randomBehaviourDesc": "Bağlı olduqda panda hərəkətlərini sabit ardıcıllıqla edir.",
+    "previewing": "Önizləmə: {name}",
+    "favorites": "Sevimlilər",
+    "favorite": "Sevimlilərə əlavə et",
+    "unfavorite": "Sevimlilərdən çıxar",
+    "onlyFavorites": "Yalnız sevimlilər",
+    "presets": "Animasiya şablonları",
+    "savePreset": "Cari seçimi saxla",
+    "presetName": "Şablonun adı",
+    "applyPreset": "Tətbiq et",
+    "deletePreset": "Sil",
+    "noPresets": "Hələ şablon yoxdur."
+  },
+  "customize": {
+    "title": "Fərdiləşdirmə Studiyası",
+    "subtitle": "Pandanı tam sizin edin. Dəyişikliklər tətbiq etməzdən əvvəl canlı görünür.",
+    "colors": "Rənglər",
+    "presets": "Görünüş şablonları",
+    "accessories": "Aksesuarlar",
+    "size": "Pandanın ölçüsü",
+    "parts": {
+      "mainFur": "Əsas tük",
+      "secondaryFur": "İkinci tük",
+      "eye": "Gözlər",
+      "nose": "Burun",
+      "paw": "Pəncələr",
+      "ear": "Qulaqlar",
+      "belly": "Qarın",
+      "tint": "Ümumi rəng mövzusu"
+    },
+    "tintStrength": "Mövzunun gücü",
+    "hex": "HEX",
+    "rgb": "RGB",
+    "palette": "Hazır palitra",
+    "picker": "Rəng seçici",
+    "resetOriginal": "Orijinala qaytar",
+    "invalidHex": "Düzgün HEX rəng daxil edin, məsələn #1C1C20",
+    "preset": {
+      "classic": "Klassik Panda",
+      "snow": "Qar Pandası",
+      "dark": "Tünd Panda",
+      "cream": "Krem Panda",
+      "pastel": "Pastel Panda",
+      "custom": "Fərdi Panda"
+    },
+    "accGroup": {
+      "collars": "Boyunbağılar",
+      "hats": "Kiçik papaqlar",
+      "glasses": "Eynəklər",
+      "scarves": "Şərflər",
+      "decor": "Şirin bəzəklər",
+      "clothing": "Geyim"
+    },
+    "acc": {
+      "collarRed": "Qırmızı boyunbağı",
+      "collarBell": "Zınqırovlu boyunbağı",
+      "collarBamboo": "Bambuk boyunbağı",
+      "hatParty": "Bayram papağı",
+      "hatBeanie": "Toxunma papaq",
+      "hatTop": "Balaca silindr papaq",
+      "glassesRound": "Dəyirmi eynək",
+      "sunglasses": "Gün eynəyi",
+      "scarfRed": "Qırmızı şərf",
+      "scarfStriped": "Zolaqlı şərf",
+      "bow": "Lent fiyonk",
+      "flower": "Gül",
+      "bamboo": "Bambuk qəlyanaltı",
+      "bowtie": "Papyon",
+      "hoodie": "Bambuk kapüşonlu",
+      "cape": "Qəhrəman plaşı",
+      "crown": "Balaca tac",
+      "headphones": "Qulaqlıq"
+    },
+    "slotNote": "Eyni yerə taxılan əşyalar bir-birini əvəz edir.",
+    "locked": "{n}-ci dostluq səviyyəsində açılır"
+  },
+  "behaviour": {
+    "title": "Davranış",
+    "subtitle": "Pandanızın xarakterini tənzimləyin.",
+    "presets": "Xarakter şablonları",
+    "preset": {
+      "calm": "Sakit",
+      "normal": "Normal",
+      "playful": "Oynaq",
+      "custom": "Fərdi"
+    },
+    "presetDesc": {
+      "calm": "Əsasən oturur, yatır və ətrafa baxır.",
+      "normal": "Balanslı hərəkət və reaksiyalar.",
+      "playful": "Daha çox qaçır, tullanır və yuvarlanır."
+    },
+    "autonomous": "Müstəqil davranış",
+    "autonomousDesc": "Panda nə edəcəyinə özü qərar versin.",
+    "sectionMovement": "Hərəkət",
+    "sectionRhythm": "Ritm",
+    "sectionInteraction": "Qarşılıqlı əlaqə",
+    "walkSpeed": "Yerimə sürəti",
+    "runSpeed": "Qaçış sürəti",
+    "jumpFrequency": "Tullanma tezliyi",
+    "randomMovementFrequency": "Təsadüfi hərəkət tezliyi",
+    "sleepFrequency": "Yuxu tezliyi",
+    "idleDuration": "Boş dayanma müddəti",
+    "mouseSensitivity": "Siçan həssaslığı",
+    "reactionIntensity": "Reaksiya gücü",
+    "sectionFun": "Əyləncə və qarşılıqlı əlaqə",
+    "speech": "Danışıq baloncukları",
+    "speechDesc": "Panda sizin dilinizdə kiçik sözlər deyir.",
+    "speechFrequency": "Nə qədər danışsın",
+    "windowWalking": "Pəncərələrin üstündə gəzmək",
+    "windowWalkingDesc": "Açıq pəncərələrin üst kənarına tullanır, pəncərəni sürüşdürəndə onunla gedir.",
+    "cursorCatch": "Kursoru tutmaq",
+    "cursorCatchDesc": "Qovmaca başlatmaq üçün siçanı silkələyin. Tutsa, kursoru bir neçə saniyə gəzdirir — azad olmaq üçün güclü silkələyin, pandaya klikləyin və ya Esc basın.",
+    "catchChance": "Tutma şansı",
+    "carryDuration": "Daşıma müddəti",
+    "hunger": "Aclıq və yemləmə",
+    "hungerDesc": "Panda zamanla acır və bambuku çox sevir.",
+    "hungerHours": "Yenidən acır",
+    "timeOfDay": "Günün vaxtına reaksiya",
+    "timeOfDayDesc": "Səhər salamı, gecə əsnəmək.",
+    "modeTitle": "Davranış rejimi",
+    "modes": {
+      "balanced": "Balanslı",
+      "autonomous": "Müstəqil",
+      "interactive": "İnteraktiv"
+    },
+    "modeDesc": {
+      "balanced": "Müstəqil həyat və qarşılıqlı əlaqənin qarışığı, arabir söhbət.",
+      "autonomous": "Daha zəngin gündəlik rejim və öz-özünə daha müxtəlif davranış.",
+      "interactive": "Əmrlərinizə və mesajlarınıza fokuslanır, əsasən yerində qalır."
+    },
+    "sectionLife": "Canlı sistemlər",
+    "mood": "Əhval sistemi",
+    "moodDesc": "Simulyasiya edilmiş əhval üz ifadəsinə, yerişə və cavablara azca təsir edir.",
+    "friendship": "Dostluq sistemi",
+    "friendshipDesc": "Birgə ünsiyyət tarixçəsi ilə artan səviyyələr.",
+    "resetFriendship": "Dostluğu sıfırla",
+    "resetFriendshipConfirm": "Dostluq səviyyəsi başlanğıca qaytarılsın?",
+    "journal": "Panda Gündəliyi",
+    "journalDesc": "Mühüm anların və icazə verilmiş xatirələrin gündəliyini saxla.",
+    "autoJournal": "Avtomatik gündəlik qeydləri",
+    "sectionProactive": "Öz-özünə söhbət",
+    "proactive": "Öz-özünə söhbət",
+    "proactiveDesc": "Panda bəzən salam verir, halınızı soruşur və ya gülməli söz deyir.",
+    "proactiveFrequency": "Tezlik",
+    "quietHours": "Sakit saatlar",
+    "quietFrom": "Başlayır",
+    "quietTo": "Bitir",
+    "dnd": "Narahat etməyin",
+    "dndDesc": "Öz-özünə heç bir mesaj yoxdur.",
+    "maxPerDay": "Gündə maksimum",
+    "welcomeBack": "Qayıdanda məni salamla",
+    "sectionDrag": "Sürüklə və burax",
+    "drag": "Sürükləməyə icazə ver",
+    "dragReactions": "Götürüləndə reaksiya versin",
+    "sectionDesktop": "Masaüstü məlumatlılığı",
+    "avoidLeft": "Sol kənardan uzaq dur",
+    "avoidRight": "Sağ kənardan uzaq dur",
+    "desktopDesc": "Pandanın girməyəcəyi təhlükəsiz zonalar (məsələn, masaüstü ikonlarının üstü).",
+    "musicDance": "Musiqiyə rəqs",
+    "musicDanceDesc": "Kompüterdə səs çalınanda rəqs edir (yalnız səs səviyyəsi oxunur).",
+    "musicSensitivity": "Musiqi həssaslığı",
+    "testProactive": "İndi nəsə de"
+  },
+  "settings": {
+    "title": "Parametrlər",
+    "subtitle": "Dil, sistem inteqrasiyası və performans.",
+    "sectionGeneral": "Ümumi",
+    "language": "Dil",
+    "languageDesc": "Dərhal hər yerdə tətbiq olunur.",
+    "theme": "İnterfeys mövzusu",
+    "themes": {
+      "system": "Sistem",
+      "light": "İşıqlı",
+      "dark": "Tünd"
+    },
+    "startWithWindows": "Windows ilə başlat",
+    "startWithWindowsDesc": "Sistemə daxil olanda panda səssizcə işə düşsün.",
+    "sectionMonitors": "Çoxlu monitor",
+    "roam": "Monitorlar arasında gəzmək",
+    "roamDesc": "Panda bir ekrandan digərinə keçə bilsin.",
+    "startDisplay": "Başlanğıc ekranı",
+    "startDisplays": {
+      "primary": "Əsas ekran",
+      "cursor": "Kursorun olduğu ekran"
+    },
+    "displaysFound": "{n} ekran aşkarlandı",
+    "sectionPerformance": "Performans",
+    "fpsLimit": "FPS limiti",
+    "renderQuality": "Görüntü keyfiyyəti",
+    "qualities": {
+      "low": "Aşağı (enerjiyə qənaət)",
+      "medium": "Orta",
+      "high": "Yüksək"
+    },
+    "idleFpsSaver": "Dincələrkən enerjiyə qənaət",
+    "idleFpsSaverDesc": "Panda oturanda və ya yatanda kadr sürətini azaldır.",
+    "sectionOverlay": "Üst qat davranışı",
+    "alwaysOnTop": "Digər pəncərələrin üstündə saxla",
+    "reassertTopmost": "Üst mövqeyi vaxtaşırı bərpa et",
+    "hideOnFullscreen": "Tam ekran tətbiqlərində və oyunlarda gizlət",
+    "hideOnFullscreenDesc": "Oyun oynayanda və ya təqdimat edəndə panda kənara çəkilir.",
+    "sectionNotifications": "Bildirişlər",
+    "notifications": "Bildirişləri aktiv et",
+    "notifyTray": "Tətbiq sistem panelində işləməyə davam edəndə xəbər ver",
+    "notifyFullscreen": "Panda tam ekran tətbiqi üçün gizlənəndə xəbər ver",
+    "sectionReset": "Sıfırlama",
+    "reset": "Tətbiq parametrlərini sıfırla",
+    "resetDesc": "Dildən başqa bütün parametrləri bərpa edir.",
+    "resetConfirm": "Bütün parametrlər standart vəziyyətə qaytarılsın? Bunu geri qaytarmaq olmaz.",
+    "resetDone": "Bütün parametrlər sıfırlandı.",
+    "openDataFolder": "Məlumat qovluğunu aç",
+    "notifyHungry": "Panda acanda xəbər ver"
+  },
+  "about": {
+    "title": "Haqqında",
+    "version": "Versiya {v}",
+    "description": "PANDA DESKTOP PET Windows 11 üçün canlı 3D masaüstü dostudur. Skeletli panda masaüstünüzün üstündə yeriyir, tullanır, yuvarlanır, mürgüləyir və sizə reaksiya verir.",
+    "featuresTitle": "İçində nələr var",
+    "features": [
+      "Sümük skeleti və üz ifadələri olan real vaxt 3D panda",
+      "Cazibə, sıçrayış və ekran kənarı toqquşmaları ilə fizika",
+      "Üç xarakter şablonu olan davranış vəziyyət maşını",
+      "Bütün monitorlarda şəffaf, klik keçirən üst qat",
+      "Rənglər, şablonlar və aksesuarlarla fərdiləşdirmə studiyası",
+      "Azərbaycan, türk, rus və ingilis dilləri"
+    ],
+    "techTitle": "Texnologiya",
+    "dataTitle": "Məlumatlarınız",
+    "dataDesc": "Parametrlər yalnız bu kompüterdə saxlanılır.",
+    "licence": "MIT lisenziyası"
+  },
+  "tray": {
+    "tooltip": "PANDA DESKTOP PET",
+    "open": "İdarəetmə Mərkəzini aç",
+    "show": "Pandanı göstər",
+    "hide": "Pandanı gizlət",
+    "pause": "Fasilə",
+    "resume": "Davam et",
+    "settings": "Parametrlər",
+    "exit": "Çıxış",
+    "feed": "Bambuk ver",
+    "talk": "{name} ilə danış"
+  },
+  "notify": {
+    "trayTitle": "Panda hələ buradadır",
+    "trayBody": "PANDA DESKTOP PET sistem panelində işləməyə davam edir. Seçimlər üçün panel ikonuna sağ klikləyin.",
+    "fullscreenTitle": "Panda fasilə verir",
+    "fullscreenBody": "Tam ekran tətbiqi aktivdir, ona görə panda gizləndi. Sonra geri qayıdacaq.",
+    "hungryTitle": "Pandanız acdır",
+    "hungryBody": "Sistem panelindən və ya İdarəetmə Mərkəzindən ona bambuk verin."
+  },
+  "errors": {
+    "webgl": "Bu kompüterdə 3D qrafika mövcud deyil. Zəhmət olmasa, qrafik drayverini yeniləyin.",
+    "saveFailed": "Parametrləri yadda saxlamaq mümkün olmadı.",
+    "loadFailed": "Saxlanmış parametrlər zədələnmişdi və sıfırlandı.",
+    "autostartFailed": "Windows başlanğıc parametrini dəyişmək mümkün olmadı.",
+    "generic": "Nəsə səhv getdi. Zəhmət olmasa, yenidən cəhd edin."
+  },
+  "speech": {
+    "greetMorning": [
+      "Sabahınız xeyir! ☀️",
+      "Sabahın xeyir! Yaxşı yatdın?",
+      "Oyan, gün başladı!"
+    ],
+    "greetAfternoon": [
+      "Günortanız xeyir!",
+      "Salam! Nahar fasiləsidir?",
+      "Yenə salam!"
+    ],
+    "greetEvening": [
+      "Axşamınız xeyir!",
+      "Artıq axşamdır? Vaxt necə tez keçir!",
+      "Salam! Gün uzun oldu?"
+    ],
+    "greetNight": [
+      "Çox gecdir… yatmaq lazımdır.",
+      "Gecə bayquşusan, hə?",
+      "Pss… gecə yarısını keçib."
+    ],
+    "idle": [
+      "Bu gün nə edirik?",
+      "Burada xoşuma gəlir.",
+      "La-la-la…",
+      "O bambuk ikonudur?",
+      "Əla gedirsən!",
+      "*xoşbəxt panda səsləri*"
+    ],
+    "hungry": [
+      "Bir az acmışam…",
+      "Bambuk varmı?",
+      "Qarnım quruldayır."
+    ],
+    "starving": [
+      "Bambuk… xahiş edirəm!",
+      "Çox acmışam…",
+      "Məni yemləyərsən? 🥺"
+    ],
+    "fed": [
+      "Nyam-nyam!",
+      "Bambuk! Ən sevdiyim!",
+      "Çox dadlıdır!"
+    ],
+    "full": [
+      "Toxam, sağ ol!",
+      "Daha yox, partlayacağam!"
+    ],
+    "sleepy": [
+      "*əsnəyir*",
+      "Çox yuxum gəlir…",
+      "Yatmaq vaxtıdır?"
+    ],
+    "dragged": [
+      "Viiii!",
+      "Hara gedirik?",
+      "Hey, məni yerə qoy!"
+    ],
+    "chaseStart": [
+      "Ooo, bu nədir?!",
+      "İndi tutacağam!",
+      "Gəl bura, balaca kursor!"
+    ],
+    "missed": [
+      "Az qalmışdı!",
+      "Nə sürətlidir!",
+      "Hıh!"
+    ],
+    "caught": [
+      "Tutdum!",
+      "Artıq mənimdir!",
+      "Ha! Tutdum səni!"
+    ],
+    "release": [
+      "Yaxşı, al!",
+      "Oldu, geri ver.",
+      "Əyləncəli idi!"
+    ],
+    "escaped": [
+      "Hey! Qaçdı!",
+      "Geri qayıt!"
+    ],
+    "gaveUp": [
+      "Mənim üçün çox sürətlidir…",
+      "Təslim oldum… hələlik."
+    ],
+    "windowTop": [
+      "Buradan mənzərə gözəldir!",
+      "Dünyanın zirvəsindəyəm!",
+      "Bunu bağlama, ha!"
+    ],
+    "dance": [
+      "Bu mahnını çox sevirəm! 🎵",
+      "Musiqi! Gəl rəqs edək!",
+      "Ritmi saxlaya bilmirəm!"
+    ],
+    "danceEnd": [
+      "Əyləncəli idi! 🎶",
+      "Bir də! Bir də!"
+    ],
+    "raceStart": [
+      "Gəl o başa qədər yarışaq!",
+      "Hazır… diqqət…"
+    ],
+    "go": [
+      "BAŞLA! 🏁"
+    ],
+    "raceWin": [
+      "Qalib gəldim! 🏆",
+      "Şəhərin ən sürətli ayısı!"
+    ],
+    "raceLose": [
+      "Az qalmışdı…",
+      "Növbəti dəfə mən qazanacağam!"
+    ],
+    "tagStart": [
+      "Gəl tutmaca oynayaq!",
+      "Bacarırsansa, tut məni!"
+    ],
+    "tagIt": [
+      "Tutdum! İndi növbə səndədir!",
+      "Tutuldun!"
+    ],
+    "tagEnd": [
+      "Çox əyləncəli idi! 😄",
+      "Sabah yenə!"
+    ],
+    "fightStart": [
+      "Yastıq döyüşü! 🛏️",
+      "Hazırlaş!"
+    ],
+    "fightWin": [
+      "Qələbə! 💪",
+      "Ha-ha, qazandım!"
+    ],
+    "fightLose": [
+      "Ooo… ulduzlar fırlanır ✨",
+      "Yaxşı, yaxşı, sən qazandın!"
+    ],
+    "hug": [
+      "Əbədi dostuq! 💛",
+      "Qucaqlaşaq!"
+    ],
+    "koalaHello": [
+      "Salam, panda! 🐨",
+      "Salam dostum! Qoşula bilərəm?"
+    ],
+    "pandaHello": [
+      "Koko! Gəldin! 🐼",
+      "Salam, Koko!"
+    ],
+    "gameStart": [
+      "Gəl oynayaq! 🎮",
+      "Sənin üçün azarkeşlik edirəm!"
+    ],
+    "gameRecord": [
+      "Yeni rekord! Möhtəşəmsən! 🏆",
+      "Vay, yeni ən yaxşı nəticə!"
+    ],
+    "gameEnd": [
+      "Yaxşı oyun idi! 👏",
+      "Bir dəfə də?"
+    ]
+  },
+  "identity": {
+    "intro": "Salam! Mən bir pandayam, amma hələ adım yoxdur. Mənə hansı adı vermək istəyərsən?",
+    "namingTitle": "Pandanıza ad verin",
+    "namingSubtitle": "Bu ad daimidir və proqram yenidən açılanda da yadda qalır.",
+    "namePlaceholder": "Məsələn: Miko",
+    "confirm": "Bəli, adım budur!",
+    "confirmPrompt": "{name}? Nə gözəl addır! Bu adı saxlayım? 🐼",
+    "thanks": "{name}! Çox xoşuma gəldi — bundan sonra mən {name}! 🎉",
+    "renameRefuse": "Mənim adım {name} 🐼 Adı yalnız Parametrlər → Kimlik bölməsində dəyişmək olar.",
+    "later": "Sonra",
+    "rename": "Adı dəyiş",
+    "renameConfirm": "Pandanın adı “{name}” olaraq dəyişdirilsin?",
+    "nameLabel": "Ad",
+    "character": "Personaj",
+    "characterPanda": "Panda",
+    "personality": "Xarakter",
+    "styles": {
+      "playful": "Oynaq",
+      "gentle": "Mülayim",
+      "witty": "Hazırcavab"
+    },
+    "errors": {
+      "empty": "Zəhmət olmasa, ad yazın.",
+      "tooLong": "Ad çox uzundur (maksimum 24 simvol).",
+      "invalid": "Yalnız hərf, rəqəm, boşluq, - və ' istifadə edin."
+    },
+    "unnamed": "Hələ adı yoxdur"
+  },
+  "ai": {
+    "ok": "Baş üstə! 🐼",
+    "remembered": "Oldu, bunu yadda saxlayacağam! 🐼",
+    "error": "Ay-ay, balaca panda beynim qarışdı. Bir də yoxlayarsan?",
+    "offline": {
+      "disabled": "Süni intellektlə söhbət söndürülüb, amma fəndlər göstərə bilərəm — “tullan” və ya “rəqs et” yaz!",
+      "notInstalled": "Hələ sözlərlə düşünə bilmirəm — Ollama quraşdırılmayıb. Amma “tullan”, “otur”, “rəqs et” kimi əmrləri yerinə yetirirəm!",
+      "notRunning": "Danışan beynim (Ollama) hazırda işləmir. “tullan” və ya “rəqs et” kimi əmrlər yenə işləyir!",
+      "noModel": "Ollama işləyir, amma hələ model yoxdur. Parametrlər → AI bölməsindən model yüklə, sonra söhbət edək!"
+    },
+    "title": "{name} ilə söhbət",
+    "newChat": "Yeni söhbət",
+    "history": "Söhbətlər",
+    "untitled": "Yeni söhbət",
+    "placeholder": "Mesaj yazın…",
+    "send": "Göndər",
+    "stop": "Dayandır",
+    "empty": "{name} ilə salamlaşın! Söhbət edə və ya “tullan”, “rəqs et”, “yadda saxla: çay sevirəm” kimi əmrlər verə bilərsiniz.",
+    "deleteChat": "Söhbəti sil",
+    "deleteConfirm": "Bu söhbət silinsin? Uzunmüddətli yaddaş və pandanın kimliyi qalır.",
+    "saveMoment": "Gündəliyə yaz",
+    "savedMoment": "Gündəliyə yazıldı",
+    "provider": "Provayder",
+    "providerName": "Ollama (lokal, pulsuz)",
+    "status": "Vəziyyət",
+    "model": "Model",
+    "server": "Server ünvanı",
+    "states": {
+      "ready": "Hazırdır",
+      "notInstalled": "Ollama quraşdırılmayıb",
+      "notRunning": "Ollama quraşdırılıb, amma işləmir",
+      "noModel": "Model yüklənməyib",
+      "checking": "Yoxlanılır…"
+    },
+    "install": "Ollama-nı yüklə",
+    "start": "Ollama-nı başlat",
+    "refresh": "Yenidən yoxla",
+    "pullHint": "Sonra terminalda model yükləyin, məsələn: ollama pull {model}",
+    "enabled": "AI ilə söhbət",
+    "enabledDesc": "Bu kompüterdəki Ollama-dan istifadə edir. Heç nə internetə göndərilmir.",
+    "temperature": "Yaradıcılıq",
+    "bubbleReplies": "Cavabları danışıq baloncuğunda göstər",
+    "memory": "Söhbətin kontekstini yadda saxla",
+    "facts": "Uzunmüddətli yaddaş",
+    "factsDesc": "{name}-dan yadda saxlamağı xahiş etdiyiniz şeylər (“yadda saxla: …” deyin).",
+    "noFacts": "Hələ heç nə saxlanmayıb.",
+    "clearChats": "Bütün söhbətləri sil",
+    "clearChatsConfirm": "Bütün söhbətlər silinsin? Uzunmüddətli yaddaş, ad və xarakter qalır.",
+    "thinking": "{name} düşünür…",
+    "you": "Siz",
+    "offlineBadge": "Oflayn rejim"
+  },
+  "life": {
+    "mood": "Əhval",
+    "friendship": "Dostluq",
+    "level": "Səviyyə {n}",
+    "toNext": "{pts} / {next} xal",
+    "maxLevel": "Ən yüksək səviyyəyə çatılıb",
+    "levels": {
+      "0": "Yeni tanışlar",
+      "1": "Tanışlar",
+      "2": "Yoldaşlar",
+      "3": "Yaxşı dostlar",
+      "4": "Ən yaxın dostlar",
+      "5": "Bambuk qardaşları"
+    },
+    "moods": {
+      "happy": "Xoşbəxt",
+      "curious": "Maraqlı",
+      "sleepy": "Yuxulu",
+      "excited": "Həyəcanlı",
+      "relaxed": "Rahat",
+      "surprised": "Təəccüblü",
+      "playful": "Oynaq",
+      "neutral": "Neytral"
+    },
+    "levelUp": "Artıq “{level}” olduq! 🎉",
+    "friendshipNote": "Dostluq birlikdə nə qədər oynadığınızı və danışdığınızı göstərir.",
+    "daysTogether": "Birlikdə {n} gün"
+  },
+  "journal": {
+    "title": "Panda Gündəliyi",
+    "subtitle": "Mühüm anlar, icazə verdiyiniz xatirələr və fəaliyyət — yalnız bu kompüterdə saxlanılır.",
+    "empty": "Gündəlik hələlik boşdur.",
+    "clear": "Gündəliyi təmizlə",
+    "clearConfirm": "Bütün gündəlik qeydləri silinsin?",
+    "delete": "Qeydi sil",
+    "filters": {
+      "all": "Hamısı",
+      "milestone": "Mühüm anlar",
+      "memory": "Xatirələr",
+      "moment": "Anlar",
+      "activity": "Fəaliyyət",
+      "friendship": "Dostluq"
+    },
+    "named": "Adımı aldım: {name}!",
+    "renamed": "Yeni adım {name}.",
+    "friendshipLevel": "Dostluq səviyyəsi {level} oldu!",
+    "memory": "Bunu yadda saxlayacağıma söz verdim",
+    "moment": "Saxlamağa dəyər an",
+    "firstMeal": "İlk bambuk yeməyi 🎋",
+    "firstCatch": "Kursoru ilk dəfə tutdum!",
+    "firstDance": "Musiqinə ilk rəqs 🎵",
+    "firstWindow": "İlk dəfə pəncərənin üstünə çıxdım",
+    "daily": "Dünən: {walks} gəzinti, {jumps} tullanma, {meals} yemək, {dances} rəqs, {chats} mesaj.",
+    "settings": "Gündəlik parametrləri",
+    "gameRecord": "{game} oyununda yeni rekord: {score}"
+  },
+  "proactive": {
+    "hello": [
+      "Salam, dostum! Sadəcə salam vermək istədim 🐼",
+      "Salam! Lazım olsam, buradayam.",
+      "Salam-salam! 👋"
+    ],
+    "howAreYou": [
+      "Bu gün necəsən?",
+      "Günün necə keçir?",
+      "Orada hər şey qaydasındadır?"
+    ],
+    "funny": [
+      "Start düyməsini yeməyə çalışdım. Bambuk deyilmiş. 😅",
+      "Maraqlı fakt: mən 0% ayı, 100% şirinəm. Dayan…",
+      "Pəncərələr ağac sayılırmı? Bir panda üçün soruşuram."
+    ],
+    "topic": [
+      "İndi ən çox sevdiyin mahnı hansıdır?",
+      "İstənilən heyvanı ev heyvanı saxlaya bilsəydin, hansını seçərdin?",
+      "Panda faktı eşitmək istəyirsən? Biz gündə təxminən 12 saat yemək yeyirik!"
+    ],
+    "welcomeBack": [
+      "Xoş gəldin! Darıxmışdım 🐼",
+      "Qayıtdın! Bambuk gətirmisən?",
+      "Yaşasın, qayıtdın!"
+    ]
+  },
+  "companion": {
+    "title": "Koala dostu",
+    "enabled": "Koala dostu",
+    "desc": "Koko adlı koala da masaüstündə yaşayır və panda ilə oynayır.",
+    "frequency": "Nə qədər tez-tez birlikdə oynasınlar",
+    "race": "Yarışlar",
+    "tag": "Tutmaca",
+    "fight": "Yastıq döyüşləri",
+    "hug": "Qucaqlaşmalar"
+  },
+  "games": {
+    "title": "Mini oyunlar",
+    "subtitle": "Elə bu paneldə oynayın — masaüstü boş qalır. Panda sizə azarkeşlik edir.",
+    "best": "Ən yaxşı",
+    "start": "Başla",
+    "back": "Geri",
+    "ready": "Hazır",
+    "score": "Xal",
+    "final": "Nəticə: {score}",
+    "newRecord": "Yeni rekord! Panda onu gündəliyə yazdı.",
+    "catch": {
+      "name": "Bambuk ovu",
+      "desc": "Düşən bambukları tut, daşlardan qaç.",
+      "how": "Siçanla və ya ← → ilə hərəkət edin. Qızıl bambuk = 3 xal. 3 can, 45 saniyə."
+    },
+    "memory": {
+      "name": "Yaddaş oyunu",
+      "desc": "8 cütün hamısını mümkün qədər az gedişlə tap.",
+      "how": "Hər gedişdə iki kart açın. Az gediş daha yaxşıdır."
+    },
+    "reaction": {
+      "name": "Panda refleksi",
+      "desc": "Panda görünən anda kliklə.",
+      "how": "Yaşıl olanı gözləyin, sonra mümkün qədər tez klikləyin. 5 raund, orta vaxt.",
+      "wait": "Pandanı gözlə…",
+      "now": "İNDİ!",
+      "early": "Çox tez! 🙈"
+    },
+    "ball": {
+      "name": "Topu havada saxla",
+      "desc": "Panda topunu havada saxla.",
+      "how": "Topu yuxarı vurmaq üçün klikləyin. Otun üstünə düşməsin!",
+      "tap": "Başlamaq üçün topa kliklə"
+    }
+  },
+  "focus": {
+    "title": "Fokus və xatırlatmalar",
+    "subtitle": "Pomodoro taymeri və yumşaq xatırlatmalar. Fokus zamanı panda susur.",
+    "settings": "Taymer parametrləri",
+    "work": "Fokus müddəti",
+    "shortBreak": "Qısa fasilə",
+    "longBreak": "Uzun fasilə",
+    "longEvery": "Uzun fasilə hər",
+    "autoBreak": "Fasilələri avtomatik başlat",
+    "quietPanda": "Fokus zamanı sakit panda",
+    "quietPandaDesc": "Söhbət yox, oyun yox, sakit davranış — sadəcə sizə yoldaşlıq edir.",
+    "start": "Fokusa başla",
+    "takeBreak": "Fasilə ver",
+    "pause": "Fasilə",
+    "resume": "Davam et",
+    "skip": "Keç",
+    "stop": "Dayandır",
+    "paused": "dayandırılıb",
+    "min": "dəq",
+    "phases": {
+      "idle": "Fokusa hazır",
+      "work": "Fokus",
+      "short": "Qısa fasilə",
+      "long": "Uzun fasilə"
+    },
+    "cycles": "Tamamlanan fokus seansları: {n}",
+    "breakNow": "Qısa fasilə vaxtıdır! Gəl birlikdə gərnəşək 🧘",
+    "longBreakNow": "Əla iş! Uzun fasilə vaxtıdır 🎉",
+    "backToWork": "Fasilə bitdi — gəl yenə fokuslanaq! 💪",
+    "notifyBreakTitle": "Fasilə vaxtı",
+    "notifyBreakBody": "Fokus seansı bitdi. Qısa fasilə verin!",
+    "notifyWorkTitle": "Fokusa qayıdaq",
+    "notifyWorkBody": "Fasilə bitdi."
+  },
+  "reminders": {
+    "title": "Xatırlatmalar",
+    "water": "Su iç",
+    "waterDesc": "Su içməyi mehribanlıqla xatırladır.",
+    "eyes": "Gözləri dincəlt (20-20-20)",
+    "eyesDesc": "20 saniyə ərzində uzağa baxın.",
+    "stretch": "Gərnəş",
+    "stretchDesc": "Qalxıb bir az hərəkət edin (fokus zamanı ötürülür).",
+    "every": "Hər",
+    "custom": "Mənim xatırlatmalarım",
+    "textPlaceholder": "Məsələn: Anama zəng et",
+    "daily": "Hər gün",
+    "once": "Bir dəfə",
+    "add": "Əlavə et",
+    "none": "Hələ xatırlatma yoxdur.",
+    "say": {
+      "water": "Bir qurtum su vaxtıdır! 💧",
+      "eyes": "20 saniyə uzağa bax 👀",
+      "stretch": "Gəl birlikdə gərnəşək! 🙆"
+    }
+  }
+}

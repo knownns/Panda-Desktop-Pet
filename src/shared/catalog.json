@@ -1,0 +1,504 @@
+{
+  "languages": [
+    {
+      "code": "az",
+      "name": "Azərbaycan dili",
+      "flag": "AZ"
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe",
+      "flag": "TR"
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "flag": "RU"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "flag": "EN"
+    }
+  ],
+  "animations": [
+    {
+      "id": "walk",
+      "category": "movement",
+      "auto": true,
+      "frequency": 70,
+      "kind": "action"
+    },
+    {
+      "id": "run",
+      "category": "movement",
+      "auto": true,
+      "frequency": 40,
+      "kind": "action"
+    },
+    {
+      "id": "jump",
+      "category": "movement",
+      "auto": true,
+      "frequency": 40,
+      "kind": "action"
+    },
+    {
+      "id": "fall",
+      "category": "movement",
+      "auto": false,
+      "frequency": 0,
+      "kind": "physics"
+    },
+    {
+      "id": "land",
+      "category": "movement",
+      "auto": false,
+      "frequency": 0,
+      "kind": "physics"
+    },
+    {
+      "id": "roll",
+      "category": "movement",
+      "auto": true,
+      "frequency": 30,
+      "kind": "action"
+    },
+    {
+      "id": "somersaultF",
+      "category": "movement",
+      "auto": true,
+      "frequency": 20,
+      "kind": "action"
+    },
+    {
+      "id": "somersaultB",
+      "category": "movement",
+      "auto": true,
+      "frequency": 15,
+      "kind": "action"
+    },
+    {
+      "id": "windowHop",
+      "category": "movement",
+      "auto": true,
+      "frequency": 35,
+      "kind": "action"
+    },
+    {
+      "id": "breathe",
+      "category": "idle",
+      "auto": false,
+      "frequency": 0,
+      "kind": "layer"
+    },
+    {
+      "id": "blink",
+      "category": "idle",
+      "auto": false,
+      "frequency": 0,
+      "kind": "layer"
+    },
+    {
+      "id": "lookAround",
+      "category": "idle",
+      "auto": true,
+      "frequency": 50,
+      "kind": "action"
+    },
+    {
+      "id": "sit",
+      "category": "idle",
+      "auto": true,
+      "frequency": 45,
+      "kind": "action"
+    },
+    {
+      "id": "sleep",
+      "category": "idle",
+      "auto": true,
+      "frequency": 25,
+      "kind": "action"
+    },
+    {
+      "id": "stretch",
+      "category": "idle",
+      "auto": true,
+      "frequency": 30,
+      "kind": "action"
+    },
+    {
+      "id": "wakeUp",
+      "category": "idle",
+      "auto": false,
+      "frequency": 0,
+      "kind": "transition"
+    },
+    {
+      "id": "eat",
+      "category": "idle",
+      "auto": false,
+      "frequency": 0,
+      "kind": "reaction"
+    },
+    {
+      "id": "lookAtMouse",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "layer"
+    },
+    {
+      "id": "eyesFollow",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "layer"
+    },
+    {
+      "id": "clickReact",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "reaction"
+    },
+    {
+      "id": "surprised",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "reaction"
+    },
+    {
+      "id": "chaseCursor",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "reaction"
+    },
+    {
+      "id": "dance",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "reaction"
+    },
+    {
+      "id": "wave",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "reaction"
+    },
+    {
+      "id": "lookAtUser",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "reaction"
+    },
+    {
+      "id": "playful",
+      "category": "reactions",
+      "auto": true,
+      "frequency": 25,
+      "kind": "action"
+    },
+    {
+      "id": "celebrate",
+      "category": "reactions",
+      "auto": true,
+      "frequency": 10,
+      "kind": "action"
+    },
+    {
+      "id": "duoRace",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "duo"
+    },
+    {
+      "id": "duoTag",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "duo"
+    },
+    {
+      "id": "duoFight",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "duo"
+    },
+    {
+      "id": "duoHug",
+      "category": "reactions",
+      "auto": false,
+      "frequency": 0,
+      "kind": "duo"
+    }
+  ],
+  "behaviourPresets": {
+    "calm": {
+      "walkSpeed": 0.7,
+      "runSpeed": 0.6,
+      "jumpFrequency": 10,
+      "randomMovementFrequency": 25,
+      "sleepFrequency": 70,
+      "idleDuration": 9,
+      "mouseSensitivity": 40,
+      "reactionIntensity": 40,
+      "weights": {
+        "walk": 0.8,
+        "run": 0.15,
+        "jump": 0.2,
+        "roll": 0.1,
+        "somersaultF": 0.05,
+        "somersaultB": 0.05,
+        "lookAround": 1.6,
+        "sit": 2.0,
+        "sleep": 1.6,
+        "stretch": 1.2,
+        "playful": 0.3,
+        "celebrate": 0.1,
+        "windowHop": 0.3
+      }
+    },
+    "normal": {
+      "walkSpeed": 1.0,
+      "runSpeed": 1.0,
+      "jumpFrequency": 40,
+      "randomMovementFrequency": 55,
+      "sleepFrequency": 30,
+      "idleDuration": 5,
+      "mouseSensitivity": 60,
+      "reactionIntensity": 60,
+      "weights": {
+        "walk": 1.6,
+        "run": 0.6,
+        "jump": 0.7,
+        "roll": 0.5,
+        "somersaultF": 0.35,
+        "somersaultB": 0.25,
+        "lookAround": 1.0,
+        "sit": 0.9,
+        "sleep": 0.5,
+        "stretch": 0.6,
+        "playful": 0.6,
+        "celebrate": 0.25,
+        "windowHop": 0.9
+      }
+    },
+    "playful": {
+      "walkSpeed": 1.25,
+      "runSpeed": 1.3,
+      "jumpFrequency": 80,
+      "randomMovementFrequency": 85,
+      "sleepFrequency": 8,
+      "idleDuration": 2.5,
+      "mouseSensitivity": 85,
+      "reactionIntensity": 90,
+      "weights": {
+        "walk": 1.4,
+        "run": 1.6,
+        "jump": 1.5,
+        "roll": 1.3,
+        "somersaultF": 1.0,
+        "somersaultB": 0.8,
+        "lookAround": 0.5,
+        "sit": 0.4,
+        "sleep": 0.15,
+        "stretch": 0.3,
+        "playful": 1.4,
+        "celebrate": 0.7,
+        "windowHop": 1.4
+      }
+    }
+  },
+  "appearancePresets": {
+    "classic": {
+      "mainFur": "#F4F2EE",
+      "secondaryFur": "#1C1C20",
+      "eye": "#6B3E1F",
+      "nose": "#1A1A1D",
+      "paw": "#1C1C20",
+      "ear": "#1C1C20",
+      "belly": "#F7F5F1",
+      "tint": "#FFFFFF",
+      "tintStrength": 0
+    },
+    "snow": {
+      "mainFur": "#FFFFFF",
+      "secondaryFur": "#B9C3CF",
+      "eye": "#3D6E9E",
+      "nose": "#8C96A3",
+      "paw": "#AAB5C2",
+      "ear": "#B9C3CF",
+      "belly": "#FFFFFF",
+      "tint": "#E6F0FF",
+      "tintStrength": 0.15
+    },
+    "dark": {
+      "mainFur": "#5A5A62",
+      "secondaryFur": "#141416",
+      "eye": "#E0A32E",
+      "nose": "#0C0C0E",
+      "paw": "#141416",
+      "ear": "#141416",
+      "belly": "#6E6E77",
+      "tint": "#FFFFFF",
+      "tintStrength": 0
+    },
+    "cream": {
+      "mainFur": "#F6E9D2",
+      "secondaryFur": "#7A4E2D",
+      "eye": "#4A2C15",
+      "nose": "#4E2F1A",
+      "paw": "#6B4226",
+      "ear": "#7A4E2D",
+      "belly": "#FBF3E4",
+      "tint": "#FFF2DC",
+      "tintStrength": 0.1
+    },
+    "pastel": {
+      "mainFur": "#FFF1F6",
+      "secondaryFur": "#B9A3E3",
+      "eye": "#5C7FD6",
+      "nose": "#E58FB0",
+      "paw": "#C8B4EE",
+      "ear": "#F2A7C3",
+      "belly": "#FFFFFF",
+      "tint": "#FFE6F2",
+      "tintStrength": 0.12
+    }
+  },
+  "palettes": [
+    "#F4F2EE",
+    "#FFFFFF",
+    "#1C1C20",
+    "#5A5A62",
+    "#6B3E1F",
+    "#7A4E2D",
+    "#F6E9D2",
+    "#E58FB0",
+    "#F2A7C3",
+    "#B9A3E3",
+    "#5C7FD6",
+    "#3D6E9E",
+    "#6FA86A",
+    "#E0A32E",
+    "#D9534F",
+    "#2E8B8B"
+  ],
+  "accessories": [
+    {
+      "id": "collarRed",
+      "slot": "neck",
+      "group": "collars"
+    },
+    {
+      "id": "collarBell",
+      "slot": "neck",
+      "group": "collars"
+    },
+    {
+      "id": "collarBamboo",
+      "slot": "neck",
+      "group": "collars"
+    },
+    {
+      "id": "hatParty",
+      "slot": "head",
+      "group": "hats"
+    },
+    {
+      "id": "hatBeanie",
+      "slot": "head",
+      "group": "hats"
+    },
+    {
+      "id": "hatTop",
+      "slot": "head",
+      "group": "hats"
+    },
+    {
+      "id": "glassesRound",
+      "slot": "eyes",
+      "group": "glasses"
+    },
+    {
+      "id": "sunglasses",
+      "slot": "eyes",
+      "group": "glasses"
+    },
+    {
+      "id": "scarfRed",
+      "slot": "scarf",
+      "group": "scarves"
+    },
+    {
+      "id": "scarfStriped",
+      "slot": "scarf",
+      "group": "scarves"
+    },
+    {
+      "id": "bow",
+      "slot": "ear",
+      "group": "decor"
+    },
+    {
+      "id": "flower",
+      "slot": "ear2",
+      "group": "decor"
+    },
+    {
+      "id": "bamboo",
+      "slot": "hand",
+      "group": "decor"
+    },
+    {
+      "id": "bowtie",
+      "slot": "neck2",
+      "group": "clothing"
+    },
+    {
+      "id": "hoodie",
+      "slot": "body",
+      "group": "clothing",
+      "unlock": 1
+    },
+    {
+      "id": "cape",
+      "slot": "back",
+      "group": "clothing",
+      "unlock": 2
+    },
+    {
+      "id": "crown",
+      "slot": "head",
+      "group": "hats",
+      "unlock": 4
+    },
+    {
+      "id": "headphones",
+      "slot": "ears",
+      "group": "decor",
+      "unlock": 3
+    }
+  ],
+  "companionColors": {
+    "koala": {
+      "mainFur": "#A3A8AE",
+      "secondaryFur": "#8A9097",
+      "eye": "#2B1F18",
+      "nose": "#2A2A2E",
+      "paw": "#5F646B",
+      "ear": "#A3A8AE",
+      "belly": "#EEEAE3",
+      "tint": "#FFFFFF",
+      "tintStrength": 0
+    }
+  }
+}

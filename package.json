@@ -1,0 +1,83 @@
+{
+  "name": "panda-desktop-pet",
+  "productName": "PANDA DESKTOP PET",
+  "version": "1.2.0",
+  "description": "Interactive 3D panda companion that lives on your Windows desktop.",
+  "main": "src/main/main.js",
+  "author": "knownns",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/knownns/Software-Library.git"
+  },
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test \"test/unit/*.test.mjs\"",
+    "test:e2e": "node test/e2e/smoke.mjs && node test/e2e/features.mjs && node test/e2e/ai.mjs && node test/e2e/package2.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "dist:win": "npm run dist:portable && npm run dist:installer",
+    "dist:dir": "electron-builder --win dir --x64",
+    "dist:portable": "electron-builder --win portable --x64",
+    "dist:installer": "node scripts/build-installer.mjs"
+  },
+  "dependencies": {
+    "koffi": "2.15.6",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "electron": "45.6.2",
+    "electron-builder": "26.0.12",
+    "playwright": "1.63.0",
+    "png-to-ico": "2.1.8",
+    "resedit": "2.0.3"
+  },
+  "build": {
+    "appId": "com.knownns.pandadesktoppet",
+    "productName": "PANDA DESKTOP PET",
+    "executableName": "PandaDesktopPet",
+    "copyright": "Copyright © 2026 knownns",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json",
+      "!node_modules/three/src/**",
+      "!node_modules/three/examples/**",
+      "!node_modules/three/build/three.cjs",
+      "!node_modules/three/build/three.core.js",
+      "!node_modules/three/build/three.module.js",
+      "!node_modules/three/build/three.tsl*",
+      "!node_modules/three/build/three.webgpu*",
+      "!node_modules/koffi/lib/**",
+      "!node_modules/koffi/src/**",
+      "!node_modules/koffi/vendor/**",
+      "!node_modules/koffi/doc/**",
+      "!node_modules/koffi/build/koffi/!(win32_x64)/**",
+      "!node_modules/koffi/build/koffi/win32_x64/*.{exp,lib}"
+    ],
+    "asarUnpack": [
+      "node_modules/koffi/build/koffi/win32_x64/*.node"
+    ],
+    "afterPack": "scripts/after-pack.js",
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": false,
+      "artifactName": "PandaDesktopPet-${version}-${arch}-${target}.${ext}"
+    },
+    "portable": {
+      "artifactName": "PandaDesktopPet-Portable-${version}.${ext}"
+    }
+  }
+}
